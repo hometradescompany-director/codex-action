@@ -244,6 +244,8 @@ jobs:
       final_message: ${{ steps.run_codex.outputs.final-message }}
 ```
 
+To compare a workflow validation with a second terminal, see [portable validation receipts](examples/validation-receipts/README.md).
+
 ## Additional tips
 
 - Run this action after `actions/checkout@v5` so Codex has access to your repository contents.
